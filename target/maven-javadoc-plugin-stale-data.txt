@@ -1,0 +1,45 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+-encoding
+'UTF-8'
+-protected
+-source
+'22'
+-sourcepath
+'C:/Users/valen/OneDrive/Documentos/NetBeansProjects/Examen_1_253311/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/valen/OneDrive/Documentos/NetBeansProjects/Examen_1_253311/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'Examen_1_253311 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'Examen_1_253311 1.0-SNAPSHOT API'
+Controlador
+Modelo
+Vista
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\Examen_1_253311\src\main\java = 1759918596630
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\Examen_1_253311\target\reports\apidocs\allclasses-index.html = 1759924691619
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\Examen_1_253311\target\reports\apidocs\allpackages-index.html = 1759924691623
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\Examen_1_253311\target\reports\apidocs\element-list = 1759924691423
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\Examen_1_253311\target\reports\apidocs\help-doc.html = 1759924691655
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\Examen_1_253311\target\reports\apidocs\index-all.html = 1759924691646
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\Examen_1_253311\target\reports\apidocs\index.html = 1759924691595
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\Examen_1_253311\target\reports\apidocs\member-search-index.js = 1759924691626
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\Examen_1_253311\target\reports\apidocs\module-search-index.js = 1759924691624
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\Examen_1_253311\target\reports\apidocs\overview-summary.html = 1759924691650
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\Examen_1_253311\target\reports\apidocs\overview-tree.html = 1759924691586
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\Examen_1_253311\target\reports\apidocs\package-search-index.js = 1759924691625
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\Examen_1_253311\target\reports\apidocs\search.html = 1759924691648
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\Examen_1_253311\target\reports\apidocs\serialized-form.html = 1759924691523
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\Examen_1_253311\target\reports\apidocs\tag-search-index.js = 1759924691628
+C:\Users\valen\OneDrive\Documentos\NetBeansProjects\Examen_1_253311\target\reports\apidocs\type-search-index.js = 1759924691626
